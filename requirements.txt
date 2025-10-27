@@ -1,0 +1,54 @@
+# Core Python data stack
+numpy
+pandas
+scipy
+
+# Data visualization
+matplotlib
+seaborn
+plotly
+
+# Machine Learning
+scikit-learn
+xgboost
+lightgbm
+catboost
+
+# Deep Learning (for text and hybrid models)
+tensorflow
+keras
+torch
+transformers
+
+# NLP preprocessing
+nltk
+spacy
+textblob
+sentencepiece
+
+# Model evaluation & explainability
+shap
+lime
+
+# Experiment tracking
+mlflow
+joblib
+
+# API and deployment
+fastapi
+uvicorn
+
+# Utilities and helpers
+tqdm
+python-dotenv
+PyYAML
+
+# Notebook support
+jupyter
+jupyterlab
+
+# Optional: to manage data schemas and JSON input
+pydantic
+
+# To ensure compatibility
+protobuf==4.25.3
